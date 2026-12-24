@@ -1,0 +1,26 @@
+{
+  "name": "claude-mobile-plugin",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Claude Code plugin and CLI that starts Claude Code Bridge so the Codex Mobile app can pair with Claude Code sessions on this computer",
+  "license": "MIT",
+  "bin": {
+    "claude-mobile": "./bin/claude-mobile.mjs"
+  },
+  "files": [
+    "bin",
+    "plugins/claude-mobile/scripts/codex-mobile-cli.cjs",
+    "plugins/claude-mobile/scripts/pair-server.mjs",
+    "plugins/claude-mobile/.claude-plugin",
+    "plugins/claude-mobile/.mcp.json",
+    "plugins/claude-mobile/commands",
+    "plugins/claude-mobile/skills"
+  ],
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.358"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

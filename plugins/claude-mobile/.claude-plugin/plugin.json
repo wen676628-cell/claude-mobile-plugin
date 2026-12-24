@@ -1,0 +1,21 @@
+{
+  "name": "claude-mobile",
+  "version": "0.1.0",
+  "description": "Pair the Codex Mobile app with Claude Code on this computer: starts Claude Code Bridge, shows the pairing QR code and codexremote:// link, and keeps the bridge running.",
+  "author": {
+    "name": "Codex Mobile"
+  },
+  "homepage": "https://github.com/wen676628-cell/claude-mobile-plugin",
+  "repository": "https://github.com/wen676628-cell/claude-mobile-plugin",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "mobile",
+    "remote-control",
+    "pairing",
+    "bridge"
+  ],
+  "commands": "./commands/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

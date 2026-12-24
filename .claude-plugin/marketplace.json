@@ -1,0 +1,19 @@
+{
+  "name": "claude-mobile",
+  "owner": {
+    "name": "wen676628-cell"
+  },
+  "metadata": {
+    "description": "Claude Code plugin that pairs the Codex Mobile app with Claude Code sessions on this computer",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-mobile",
+      "source": "./plugins/claude-mobile",
+      "description": "Start Claude Code Bridge (Claude backend) and show the pairing QR code / codexremote:// link for the Codex Mobile app.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
