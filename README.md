@@ -66,6 +66,7 @@ npx -y github:wen676628-cell/claude-mobile-plugin pair --backend claude --remote
 - Bridge 通过官方 `@anthropic-ai/claude-agent-sdk` 驱动 Claude Code：每个回合以 `resume` 方式续接会话，`canUseTool` 把 Bash / 文件修改 / 其他工具调用变成手机上的审批卡片；「总是允许」映射为 `acceptForSession`。
 - 会话列表与历史来自 `~/.claude/projects/<项目>/<session-id>.jsonl`，不需要额外数据库。
 - 启动时自动剔除 `CLAUDECODE` 环境变量，因此从 Claude Code 会话内启动 Bridge 不会被判定为嵌套会话。
+- 通过 `npx` 首次运行会安装官方 Agent SDK（含 Claude Code 运行时，约 300 MB，仅一次）；之后走缓存。已在本机安装过 Claude Code 的用户无需额外登录，Bridge 复用同一份登录凭据。
 
 ## 许可
 
