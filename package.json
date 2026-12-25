@@ -1,6 +1,6 @@
 {
   "name": "claude-mobile-plugin",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": false,
   "type": "module",
   "description": "Claude Code plugin and CLI that starts Claude Code Bridge so the Codex Mobile app can pair with Claude Code sessions on this computer",
