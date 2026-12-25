@@ -25,7 +25,7 @@ claude plugin install claude-mobile@claude-mobile
 在 Claude Code 输入：
 
 ```text
-/claude-mobile-pair
+/claude-mobile:pair
 ```
 
 或者直接说：
