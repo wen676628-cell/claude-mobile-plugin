@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Claude Code plugin that pairs the Codex Mobile app with Claude Code sessions on this computer",
-    "version": "0.1.2"
+    "version": "0.1.3"
   },
   "plugins": [
     {
       "name": "claude-mobile",
       "source": "./plugins/claude-mobile",
       "description": "Start Claude Code Bridge (Claude backend) and show the pairing QR code / codexremote:// link for the Codex Mobile app.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "category": "productivity"
     }
   ]

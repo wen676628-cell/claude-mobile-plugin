@@ -1,6 +1,6 @@
 {
   "name": "claude-mobile",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Pair the Codex Mobile app with Claude Code on this computer: starts Claude Code Bridge, shows the pairing QR code and codexremote:// link, and keeps the bridge running.",
   "author": {
     "name": "Codex Mobile"
